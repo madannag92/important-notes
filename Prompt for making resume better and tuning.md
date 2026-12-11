@@ -3,7 +3,7 @@
 A curated collection of 7 copy-paste prompts for turning robotic, repetitive AI drafts into natural, human-sounding writing.
 
 NOTE: use this string in web search to find out the latest job openings relevant to the technology -(site:myworkdayjobs.com OR site:boards.greenhouse.io) ("Bangalore" OR "Bengaluru") "Devops"
-
+In Linkedin use the string - #hiring "Devops" according to the tech stack.
 > **Curated from:** `@jaxoncoder`  
 > **How to use:** Copy any prompt below, replace `[PASTE TEXT HERE]` with your draft, and run it in ChatGPT, Claude, or Gemini.
 
