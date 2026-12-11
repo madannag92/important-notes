@@ -8,11 +8,13 @@ A curated collection of AI tools, repositories, and developer resources.
 | :--- | :--- | :--- |
 | **FreeAI** | [freeai.com](https://www.freeai.com/) | — |
 | **Olud AI** | [olud.ai](https://olud.ai/) | I can help you find AI tools, compare models and explore projects — or just search. |
-| **JellyKit** | [jellykit.site](https://jellykit.site/) |  Website which has everything |
+| **JellyKit** | [jellykit.site](https://jellykit.site/) | Website which has everything |
 | **Dusk Bot** | [dusk.bot](https://dusk.bot/) | — |
 | **fck-claude.dev** | [fck-claude.dev](https://fck-claude.dev/) | Repo of Models which we can download locally |
+| **SkillsClaude** | [skillsclaude.org](https://skillsclaude.org/) | Marketplace to browse and install community skills for Claude Code, Cursor, and Codex. |
+| **Claude Code Templates** | [aitmpl.com](https://www.aitmpl.com/) | Ready-to-install agents, skills, commands, hooks, and MCP servers for Claude Code. |
 
 ## Repositories & Reference
 
-* **[All Uncensored AI](https://github.com/51bodila/all-uncensored-ai)** — GitHub repository (`51bodila/all-uncensored-ai`)
-* **[QuickRef.ME](https://quickref.me/)** — Developer quick-reference cheatsheets (`quickref.me`)
+- **[All Uncensored AI](https://github.com/51bodila/all-uncensored-ai)** — GitHub repository (`51bodila/all-uncensored-ai`)
+- **[QuickRef.ME](https://quickref.me/)** — Developer quick-reference cheatsheets (`quickref.me`)
