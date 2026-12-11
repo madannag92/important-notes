@@ -19,3 +19,7 @@ A curated collection of AI tools, repositories, and developer resources.
 - **[All Uncensored AI](https://github.com/51bodila/all-uncensored-ai)** — GitHub repository (`51bodila/all-uncensored-ai`)
 - **[QuickRef.ME](https://quickref.me/)** — Developer quick-reference cheatsheets (`quickref.me`)
 - **[roadmap.sh](https://roadmap.sh/)** — Community-driven developer roadmaps, guides, and learning paths (`roadmap.sh`)
+- **[Andrej Karpathy](https://github.com/karpathy)** — Foundational, from-scratch LLM and neural network repositories (`nanoGPT`, `nanochat`, `llm.c`, `micrograd`)
+- **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** — Open-source, self-hosted multi-model AI workspace with MCP, Artifacts, and Code Interpreter support
+- **[Stickman Video Director](https://github.com/kaomei/stickman-video-director)** — AI agent skill for Claude Code, Codex, and Gemini to turn scripts into animated stickman videos
+- **[MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)** — Automated LLM-powered pipeline for generating HD short videos with voiceovers and subtitles
