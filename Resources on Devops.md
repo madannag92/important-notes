@@ -39,6 +39,7 @@ A curated collection of DevOps roadmaps, interactive learning platforms, core to
 | Resource | Focus | Description |
 | :--- | :--- | :--- |
 | **[DevOps Command Reference](https://github.com/Pradumnasaraf/DevOps/tree/main)** | CLI Cheatsheet | ⭐ **Highly recommended** repository packed with essential DevOps CLI commands. |
+| **[Kubernetes Command Cheat Sheet](https://github.com/omerbsezer/Fast-Kubernetes/blob/main/KubernetesCommandCheatSheet.md)** | `kubectl` Cheatsheet | Comprehensive quick-reference guide covering essential `kubectl` commands, cluster inspection, debugging, and resource management. |
 | **[DevOps Automation Scripts](https://github.com/RishikeshOps/Scripts/tree/main)** | Shell & Automation | Practical shell and automation scripts for everyday operational tasks. |
 | **[IsUpMap](https://github.com/Jaironlanda/isupmap)** | Observability | Visual uptime and service status monitoring map project. |
 
@@ -54,5 +55,5 @@ A curated collection of DevOps roadmaps, interactive learning platforms, core to
 
 ---
 
-> **💡 Suggested Study Flow:** Start with **DevOps Roadmap** or **Edufly** for structure, practice daily via **90 Days of DevOps**, visualize cluster internals with **KubeLearn**, build cloud and IaC labs using **StackSimplify** and **Ömer Berat Sezer's Fast-Series**, and drill **DevOps Exercises** before interviews.
+> **💡 Suggested Study Flow:** Start with **DevOps Roadmap** or **Edufly** for structure, practice daily via **90 Days of DevOps**, visualize cluster internals with **KubeLearn**, build cloud and IaC labs using **StackSimplify** and **Ömer Berat Sezer's Fast-Series**, keep the **Kubernetes Command Cheat Sheet** handy while practicing, and drill **DevOps Exercises** before interviews.
 
