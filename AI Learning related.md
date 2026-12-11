@@ -5,14 +5,14 @@
 - **[AWS AI Practitioner Study Notes](https://github.com/kananinirav/aws-certified-ai-practitioner-study-notes/tree/master)** — Domain-by-domain exam notes
 - **[AIF-C01 Study Repo](https://github.com/jwalsh/aif-c01)** — Extra notes & exam references
 
-### 🤖 AI Engineering & Agents
+### 🤖 AI Engineering, MLOps & Agents
 - **[AI Engineering From Scratch](https://aiengineeringfromscratch.com/)** — Core AI engineering foundations
 - **[AI Engineering Hub](https://github.com/patchy631/ai-engineering-hub)** — Hands-on LLM, RAG & agent tutorials
 - **[500 AI Agents Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)** — Open-source agent ideas & code
 - **[Learn Harness Engineering](https://github.com/walkinglabs/learn-harness-engineering)** — Building reliable agent harnesses
 - **[AI Agents for Beginners](https://www.freecodecamp.org/news/ai-agents-for-beginners/)** — Step-by-step beginner guide
-- ** https://github.com/patchy631/ai-engineering-hub
-- ** https://github.com/asgeirtj/system_prompts_leaks
+- **[System Prompts Leaks](https://github.com/asgeirtj/system_prompts_leaks)** — Collection of extracted system prompts from major AI models and tools
+- **[Awesome MLOps](https://github.com/visenger/awesome-mlops)** — Curated list of references, tools, and frameworks for Machine Learning Operations
 
 ### ⚡ Claude Code & Workflows
 - **[Superpowers](https://github.com/obra/superpowers)** — Agentic skills & dev workflow framework
