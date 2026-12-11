@@ -1,10 +1,10 @@
-# 📈 Indian Stock Market (NSE/BSE) Screeners & AI Trading Agents
+# 📈 Stock Market Screeners & AI Trading Agents
 
-A curated collection of open-source stock screeners, multi-agent research frameworks, and AI-powered technical analysis tools built specifically for the Indian equity and derivatives markets.
+A curated collection of open-source stock screeners, multi-agent research frameworks, Claude trading skills, and AI-powered technical analysis tools—focused primarily on the Indian equity and derivatives markets (NSE/BSE), alongside general equity research workflows.
 
 ---
 
-## 🔍 Stock Screeners & Option Chain Tools
+## 🔍 Indian Market (NSE/BSE) Screeners & Option Chain Tools
 
 | Repository | Stack / UI | Key Features & Focus |
 | :--- | :--- | :--- |
@@ -13,7 +13,7 @@ A curated collection of open-source stock screeners, multi-agent research framew
 
 ---
 
-## 🤖 AI Trading & Multi-Agent Research Systems
+## 🤖 AI Trading & Multi-Agent Research Systems (NSE/BSE)
 
 | Repository | Architecture | Key Features & Focus |
 | :--- | :--- | :--- |
@@ -23,4 +23,12 @@ A curated collection of open-source stock screeners, multi-agent research framew
 
 ---
 
-> **⚠️ Disclaimer:** All repositories listed above are intended strictly for educational, research, and paper-trading purposes. None of these tools constitute SEBI-registered financial or investment advice.
+## ⚡ AI Agent Skills & Equity Research Workflows (Global / US)
+
+| Repository | Stack / Architecture | Key Features & Focus |
+| :--- | :--- | :--- |
+| **[Claude Trading Skills](https://github.com/tradermonty/claude-trading-skills)** | Claude Code / Agent Skills, Python | Modular pack of 70+ AI agent skills for equity investors and swing traders—covering market breadth, VCP/CAN SLIM screeners, ATR/Kelly position sizing, pre-trade discipline gates, and trade journaling. |
+
+---
+
+> **⚠️ Disclaimer:** All repositories listed above are intended strictly for educational, research, and paper-trading purposes. None of these tools constitute SEBI-registered or regulated financial/investment advice.
