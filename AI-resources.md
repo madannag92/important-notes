@@ -8,7 +8,7 @@ A curated collection of AI tools, repositories, and developer resources.
 | :--- | :--- | :--- |
 | **FreeAI** | [freeai.com](https://www.freeai.com/) | — |
 | **Olud AI** | [olud.ai](https://olud.ai/) | — |
-| **JellyKit** | [jellykit.site](https://jellykit.site/) | — |
+| **JellyKit** | [jellykit.site](https://jellykit.site/) | — | Website which has everything
 | **Dusk Bot** | [dusk.bot](https://dusk.bot/) | — |
 | **fck-claude.dev** | [fck-claude.dev](https://fck-claude.dev/) | — |
 
