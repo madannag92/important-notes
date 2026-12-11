@@ -25,6 +25,7 @@ A curated collection of DevOps roadmaps, interactive learning platforms, core to
 | Resource | Focus | Description |
 | :--- | :--- | :--- |
 | **[StackSimplify](https://github.com/stacksimplify)** | AWS, K8s & Terraform | ⭐ **Must-go-through** repositories covering AWS, Terraform, Kubernetes, and real-world DevOps implementations. |
+| **[Ömer Berat Sezer (Fast-Series)](https://github.com/omerbsezer)** | K8s, Terraform & Ansible Labs | Practical, lab-focused repositories (`Fast-Kubernetes`, `Fast-Terraform`, `Fast-Docker`, `Fast-Ansible`, and `Fast-AWS`) with step-by-step guides and examples. |
 | **[Awesome Cloud Projects](https://github.com/mzazon/awesome-cloud-projects)** | Project Ideas | Hands-on cloud project ideas to build practical architecture and deployment skills. |
 | **[Terraform Best Practices](https://github.com/ozbillwang/terraform-best-practices)** | Infrastructure as Code | Sample repository and conventions for structuring clean, maintainable Terraform code. |
 | **[Awesome AWS — DevOps](https://github.com/donnemartin/awesome-aws#devops)** | AWS Ecosystem | Curated directory of AWS DevOps tools, frameworks, and libraries. |
@@ -53,4 +54,5 @@ A curated collection of DevOps roadmaps, interactive learning platforms, core to
 
 ---
 
-> **💡 Suggested Study Flow:** Start with **DevOps Roadmap** or **Edufly** for structure, practice daily via **90 Days of DevOps**, visualize cluster internals with **KubeLearn**, build cloud labs using **StackSimplify**, and drill **DevOps Exercises** before interviews.
+> **💡 Suggested Study Flow:** Start with **DevOps Roadmap** or **Edufly** for structure, practice daily via **90 Days of DevOps**, visualize cluster internals with **KubeLearn**, build cloud and IaC labs using **StackSimplify** and **Ömer Berat Sezer's Fast-Series**, and drill **DevOps Exercises** before interviews.
+
