@@ -18,3 +18,4 @@ A curated collection of AI tools, repositories, and developer resources.
 
 - **[All Uncensored AI](https://github.com/51bodila/all-uncensored-ai)** — GitHub repository (`51bodila/all-uncensored-ai`)
 - **[QuickRef.ME](https://quickref.me/)** — Developer quick-reference cheatsheets (`quickref.me`)
+- **[roadmap.sh](https://roadmap.sh/)** — Community-driven developer roadmaps, guides, and learning paths (`roadmap.sh`)
