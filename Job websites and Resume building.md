@@ -76,6 +76,7 @@ Curated frameworks and system prompts to tailor resumes using LLMs (Claude, Chat
 - [LandOffer AI](https://landoffer.ai/) — End-to-end application tracking and recommendation suite.
 - [HireDue](https://hiredue.com/) — Direct recruiter outreach and match automation.
 - [HireFT](https://hireft.com/) — Automated full-time placement matching.
+- [GullyHire](https://gullyhire.in/) — Map-based Indian startup job and internship aggregator with resume fit scoring and AI application autopilot.
 
 ### Tech & Developer Job Boards
 - [HiringCafe](https://hiringcafe.com/) — Aggregator pulling clean, un-scraped jobs straight from company ATS portals.
@@ -97,6 +98,7 @@ Curated frameworks and system prompts to tailor resumes using LLMs (Claude, Chat
 ### Compensation & Market Intelligence
 - [Levels.fyi](https://www.levels.fyi/) — Verified salary benchmarks, leveling comparisons, and total compensation breakdowns.
 - [Layoffs & Hires](https://layoffsandhires.com/) — Real-time tracking of hiring sprees, reductions, and headcount changes.
+- [Layoff Map](https://layoffmap.com/companies) — Global tracker and company-level database visualizing tech layoffs and workforce reductions.
 
 ---
 
