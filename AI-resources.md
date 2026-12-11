@@ -10,7 +10,7 @@ A curated collection of AI tools, repositories, and developer resources.
 | **Olud AI** | [olud.ai](https://olud.ai/) | I can help you find AI tools, compare models and explore projects — or just search. |
 | **JellyKit** | [jellykit.site](https://jellykit.site/) |  Website which has everything |
 | **Dusk Bot** | [dusk.bot](https://dusk.bot/) | — |
-| **fck-claude.dev** | [fck-claude.dev](https://fck-claude.dev/) | — |
+| **fck-claude.dev** | [fck-claude.dev](https://fck-claude.dev/) | Repo of Models which we can download locally |
 
 ## Repositories & Reference
 
